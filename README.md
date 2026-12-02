@@ -52,8 +52,8 @@ MISSION    = "Engineering intelligent agents, real-time systems, and production 
 
 ## `> $ ls -la ./experience/`
 
-### `01` // **Pyramid Consulting** — *AI Agent Developer (Intern)*
-![Location](https://img.shields.io/badge/LOC-Bengaluru%2C_India-0D1117?style=flat-square&logo=googlemaps&logoColor=00FF41&labelColor=003B00) ![Duration](https://img.shields.io/badge/TERM-04--02--2026_to_Present-0D1117?style=flat-square&logo=clockify&logoColor=00FF41&labelColor=003B00) ![Programs](https://img.shields.io/badge/PROGRAMS-CelsiorTech_%28Pyramid_Consulting_Inc%29_%26_Hoonr-0D1117?style=flat-square&logo=gnubash&logoColor=00FF41&labelColor=003B00)
+### `01` // **CelsiorTech (Pyramid Consulting)** — *Software Development Engineer (SDE)*
+![Location](https://img.shields.io/badge/LOC-Bengaluru%2C_India-0D1117?style=flat-square&logo=googlemaps&logoColor=00FF41&labelColor=003B00) ![Duration](https://img.shields.io/badge/TERM-04--02--2026_to_Present-0D1117?style=flat-square&logo=clockify&logoColor=00FF41&labelColor=003B00) ![Programs](https://img.shields.io/badge/PROGRAMS-Hoonr-0D1117?style=flat-square&logo=gnubash&logoColor=00FF41&labelColor=003B00)
 
 ```diff
 + Built AI-powered recruitment agents to source and evaluate candidates across LinkedIn, Exa, and external platforms.
